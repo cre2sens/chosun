@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bash \"C:/Users/cresens/.claude/plugins/cache/claude-plugins-official/superpowers/5.0.6/skills/brainstorming/scripts/start-server.sh\" --project-dir \"c:/coding/chosun\")",
+      "Bash(node -e \"const d = require\\(''./data/kings.json''\\); console.log\\(''왕 수:'', d.length, ''/ 첫 번째:'', d[0].name, ''/ 마지막:'', d[d.length-1].name\\)\")",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(node -e \"const d = require\\(''./data/kings.json''\\); const sample = d[3]; console.log\\(''Sample \\(세종\\):'', JSON.stringify\\(sample, null, 2\\).slice\\(0, 400\\) + ''...''\\); console.log\\(''Valid era values:'', [...new Set\\(d.map\\(k => k.era\\)\\)].sort\\(\\)\\); console.log\\(''Achievement categories:'', [...new Set\\(d.flatMap\\(k => k.achievements.map\\(a => a.category\\)\\)\\)].sort\\(\\)\\);\")",
+      "Bash(node -e \"const d = require\\(''c:/coding/chosun/data/kings.json''\\); console.log\\(d.length, d[0].name, d[26].name, d.every\\(k => k.id && k.name && k.era && k.reignStart && k.reignEnd && k.achievements && k.categoryScores\\)\\)\")",
+      "Bash(node -e \"const d = require\\(''c:/coding/chosun/data/kings.json''\\); const k4 = d[3]; const k27 = d[26]; console.log\\(''King 4 \\(세종\\):'', k4.name, ''Has 훈민정음:'', k4.achievements.some\\(a => a.label.includes\\(''훈민정음''\\)\\)\\); console.log\\(''King 27 \\(순종\\):'', k27.name, ''Era:'', k27.era, ''Is 후기:'', k27.era === ''후기''\\)\")",
+      "Bash(node -e \"const d = require\\(''c:/coding/chosun/data/kings.json''\\); console.log\\(''Early \\(초기 - ids 1-9\\):'', d.slice\\(0,9\\).every\\(k => k.era === ''초기''\\)\\); console.log\\(''Mid \\(중기 - ids 10-18\\):'', d.slice\\(9,18\\).every\\(k => k.era === ''중기''\\)\\); console.log\\(''Late \\(후기 - ids 19-27\\):'', d.slice\\(18,27\\).every\\(k => k.era === ''후기''\\)\\); const sample = [d[0], d[9], d[18]]; sample.forEach\\(k => console.log\\(k.id, k.name, k.era, ''achievements:'', k.achievements.length, ''categories:'', Object.keys\\(k.categoryScores\\).join\\('', ''\\)\\)\\)\")"
+    ]
+  }
+}

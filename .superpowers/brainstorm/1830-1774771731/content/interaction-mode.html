@@ -1,0 +1,120 @@
+<h2>왕 클릭 시 상세 정보가 어떻게 나타날까요?</h2>
+<p class="subtitle">인터랙션 방식을 선택해 주세요</p>
+
+<div class="cards">
+  <div class="card" data-choice="sidepanel" onclick="toggleSelect(this)">
+    <div class="card-image" style="background:#f8f5f0;padding:12px;border-radius:8px;min-height:200px;">
+      <div style="display:flex;gap:8px;height:180px;">
+        <!-- Timeline (left) -->
+        <div style="width:55%;background:#fff;border-radius:6px;border:1px solid #e2d9c9;padding:10px;overflow:hidden;">
+          <div style="font-size:10px;color:#9f8060;font-weight:bold;margin-bottom:8px;">조선 왕조 연대기</div>
+          <div style="display:flex;flex-direction:column;gap:6px;position:relative;">
+            <div style="position:absolute;left:10px;top:0;bottom:0;width:1px;background:#e2d9c9;"></div>
+            <div style="display:flex;align-items:center;gap:8px;padding-left:20px;position:relative;">
+              <div style="position:absolute;left:7px;width:7px;height:7px;background:#e2d9c9;border-radius:50%;"></div>
+              <div style="font-size:10px;color:#718096;">1대 태조</div>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;padding-left:20px;position:relative;">
+              <div style="position:absolute;left:7px;width:7px;height:7px;background:#e2d9c9;border-radius:50%;"></div>
+              <div style="font-size:10px;color:#718096;">2대 정종</div>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;padding-left:20px;position:relative;background:#fef9ee;border-radius:4px;margin-right:4px;">
+              <div style="position:absolute;left:6px;width:9px;height:9px;background:#c5a468;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #c5a468;"></div>
+              <div style="font-size:10px;font-weight:bold;color:#2d3748;">4대 세종 ←선택됨</div>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;padding-left:20px;position:relative;">
+              <div style="position:absolute;left:7px;width:7px;height:7px;background:#e2d9c9;border-radius:50%;"></div>
+              <div style="font-size:10px;color:#718096;">5대 문종</div>
+            </div>
+          </div>
+        </div>
+        <!-- Side Panel (right) -->
+        <div style="flex:1;background:#fff;border-radius:6px;border:1px solid #c5a468;padding:10px;box-shadow:2px 0 12px rgba(197,164,104,0.15);">
+          <div style="font-size:11px;font-weight:bold;color:#2d3748;margin-bottom:6px;">세종대왕 👑</div>
+          <div style="display:flex;gap:4px;margin-bottom:6px;">
+            <div style="flex:1;background:#f8f5f0;border-radius:3px;padding:4px;text-align:center;font-size:9px;color:#9f8060;"><div style="font-weight:bold;color:#c5a468;font-size:12px;">32</div>재위년</div>
+            <div style="flex:1;background:#f8f5f0;border-radius:3px;padding:4px;text-align:center;font-size:9px;color:#9f8060;"><div style="font-weight:bold;color:#c5a468;font-size:12px;">8</div>업적</div>
+          </div>
+          <div style="font-size:9px;color:#718096;display:flex;flex-direction:column;gap:3px;">
+            <div style="display:flex;align-items:center;gap:4px;"><span style="width:24px;color:#9f8060;">문화</span><div style="flex:1;height:3px;background:#f0ebe3;border-radius:2px;"><div style="width:90%;height:100%;background:#c5a468;border-radius:2px;"></div></div></div>
+            <div style="display:flex;align-items:center;gap:4px;"><span style="width:24px;color:#9f8060;">과학</span><div style="flex:1;height:3px;background:#f0ebe3;border-radius:2px;"><div style="width:80%;height:100%;background:#c5a468;border-radius:2px;"></div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>사이드 패널</h3>
+      <p>타임라인 옆에 상세 패널이 슬라이드로 열림. 페이지 이동 없이 비교하기 편함.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="modal" onclick="toggleSelect(this)">
+    <div class="card-image" style="background:#f8f5f0;padding:12px;border-radius:8px;min-height:200px;position:relative;">
+      <!-- Background timeline (dimmed) -->
+      <div style="background:#fff;border-radius:6px;border:1px solid #e2d9c9;padding:10px;height:180px;opacity:0.35;filter:blur(1px);">
+        <div style="font-size:10px;color:#9f8060;margin-bottom:6px;">조선 왕조 연대기</div>
+        <div style="display:flex;flex-direction:column;gap:5px;padding-left:16px;">
+          <div style="font-size:10px;color:#718096;">1대 태조</div>
+          <div style="font-size:10px;color:#718096;">4대 세종</div>
+          <div style="font-size:10px;color:#718096;">7대 세조</div>
+        </div>
+      </div>
+      <!-- Modal overlay -->
+      <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:80%;background:#fff;border-radius:8px;border:1px solid #c5a468;padding:12px;box-shadow:0 8px 30px rgba(0,0,0,0.18);">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+          <div style="font-size:12px;font-weight:bold;color:#2d3748;">세종대왕 👑</div>
+          <div style="font-size:10px;color:#a0aec0;cursor:pointer;">✕</div>
+        </div>
+        <div style="display:flex;gap:4px;margin-bottom:6px;">
+          <div style="flex:1;background:#f8f5f0;border-radius:3px;padding:4px;text-align:center;font-size:9px;color:#9f8060;"><div style="font-weight:bold;color:#c5a468;font-size:11px;">32년</div>재위</div>
+          <div style="flex:1;background:#f8f5f0;border-radius:3px;padding:4px;text-align:center;font-size:9px;color:#9f8060;"><div style="font-weight:bold;color:#c5a468;font-size:11px;">8개</div>업적</div>
+          <div style="flex:1;background:#f8f5f0;border-radius:3px;padding:4px;text-align:center;font-size:9px;color:#9f8060;"><div style="font-weight:bold;color:#c5a468;font-size:11px;">황금기</div>시대</div>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:3px;">
+          <span style="background:#fef9ee;color:#9f6000;border:1px solid #f0d080;border-radius:8px;padding:1px 5px;font-size:9px;">한글 창제</span>
+          <span style="background:#f0f7ff;color:#2563eb;border:1px solid #bfdbfe;border-radius:8px;padding:1px 5px;font-size:9px;">집현전</span>
+          <span style="background:#f0fdf4;color:#16a34a;border:1px solid #bbf7d0;border-radius:8px;padding:1px 5px;font-size:9px;">측우기</span>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>모달 팝업</h3>
+      <p>화면 중앙에 팝업으로 표시되고 배경이 흐려짐. 상세 내용에 집중하기 좋음.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="inline" onclick="toggleSelect(this)">
+    <div class="card-image" style="background:#f8f5f0;padding:12px;border-radius:8px;min-height:200px;">
+      <div style="background:#fff;border-radius:6px;border:1px solid #e2d9c9;padding:10px;height:180px;overflow:hidden;">
+        <div style="font-size:10px;color:#9f8060;font-weight:bold;margin-bottom:6px;">조선 왕조 연대기</div>
+        <div style="display:flex;flex-direction:column;gap:4px;position:relative;">
+          <div style="position:absolute;left:10px;top:0;bottom:0;width:1px;background:#e2d9c9;"></div>
+          <div style="display:flex;align-items:center;gap:8px;padding-left:20px;position:relative;">
+            <div style="position:absolute;left:7px;width:7px;height:7px;background:#e2d9c9;border-radius:50%;"></div>
+            <div style="font-size:10px;color:#718096;">1대 태조 · 1392~1398</div>
+          </div>
+          <!-- Expanded inline -->
+          <div style="padding-left:20px;position:relative;">
+            <div style="position:absolute;left:7px;top:6px;width:9px;height:9px;background:#c5a468;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #c5a468;"></div>
+            <div style="background:#fef9ee;border:1px solid #f0d080;border-radius:6px;padding:8px;margin-bottom:4px;">
+              <div style="font-size:10px;font-weight:bold;color:#2d3748;margin-bottom:4px;">4대 세종대왕 · 1418~1450</div>
+              <div style="display:flex;gap:3px;flex-wrap:wrap;">
+                <span style="background:#fff;color:#9f6000;border:1px solid #f0d080;border-radius:6px;padding:1px 5px;font-size:9px;">한글 창제</span>
+                <span style="background:#fff;color:#2563eb;border:1px solid #bfdbfe;border-radius:6px;padding:1px 5px;font-size:9px;">집현전</span>
+                <span style="background:#fff;color:#16a34a;border:1px solid #bbf7d0;border-radius:6px;padding:1px 5px;font-size:9px;">측우기</span>
+              </div>
+            </div>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;padding-left:20px;position:relative;">
+            <div style="position:absolute;left:7px;width:7px;height:7px;background:#e2d9c9;border-radius:50%;"></div>
+            <div style="font-size:10px;color:#718096;">5대 문종 · 1450~1452</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>인라인 확장</h3>
+      <p>타임라인 내에서 해당 왕 항목이 아래로 펼쳐짐. 스크롤 흐름을 유지하며 탐색 가능.</p>
+    </div>
+  </div>
+</div>

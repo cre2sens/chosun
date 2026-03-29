@@ -1,0 +1,105 @@
+<h2>왕 클릭 시 보여줄 상세 정보 구성</h2>
+<p class="subtitle">어떤 수준의 정보를 보여드릴까요? 세종대왕 예시로 비교해 보세요</p>
+
+<div class="cards">
+  <div class="card" data-choice="simple" onclick="toggleSelect(this)">
+    <div class="card-image" style="background:#f8f5f0;padding:16px;border-radius:8px;min-height:220px;">
+      <div style="background:#fff;border-radius:8px;padding:16px;border:1px solid #e2d9c9;box-shadow:0 2px 8px rgba(0,0,0,0.06);">
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:12px;padding-bottom:12px;border-bottom:1px solid #f0ebe3;">
+          <div style="width:44px;height:44px;background:#f0ebe3;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px;">👑</div>
+          <div>
+            <div style="font-size:16px;font-weight:bold;color:#2d3748;">세종대왕</div>
+            <div style="font-size:12px;color:#9f8060;">제 4대 왕 · 1418 ~ 1450 (재위 32년)</div>
+          </div>
+        </div>
+        <div style="font-size:12px;color:#718096;margin-bottom:10px;">주요 업적</div>
+        <ul style="margin:0;padding-left:16px;display:flex;flex-direction:column;gap:5px;">
+          <li style="font-size:12px;color:#2d3748;">훈민정음(한글) 창제</li>
+          <li style="font-size:12px;color:#2d3748;">집현전 설치</li>
+          <li style="font-size:12px;color:#2d3748;">측우기·자격루 등 과학기술 발전</li>
+          <li style="font-size:12px;color:#2d3748;">4군 6진 개척으로 영토 확장</li>
+        </ul>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>간결형</h3>
+      <p>기본 정보 + 업적 목록만 표시. 빠르고 깔끔하게 핵심만 전달.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="detailed" onclick="toggleSelect(this)">
+    <div class="card-image" style="background:#f8f5f0;padding:16px;border-radius:8px;min-height:220px;">
+      <div style="background:#fff;border-radius:8px;padding:14px;border:1px solid #e2d9c9;box-shadow:0 2px 8px rgba(0,0,0,0.06);">
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px;">
+          <div style="width:40px;height:40px;background:#f0ebe3;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;">👑</div>
+          <div>
+            <div style="font-size:15px;font-weight:bold;color:#2d3748;">세종대왕 <span style="font-size:11px;background:#fef9ee;color:#c5a468;border:1px solid #f0d080;padding:1px 6px;border-radius:10px;">성군</span></div>
+            <div style="font-size:11px;color:#9f8060;">제 4대 · 1418~1450 · 재위 32년</div>
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:10px;">
+          <div style="background:#f8f5f0;border-radius:4px;padding:6px;font-size:10px;"><span style="color:#9f8060;">본명</span><br><span style="color:#2d3748;font-weight:500;">이도(李祹)</span></div>
+          <div style="background:#f8f5f0;border-radius:4px;padding:6px;font-size:10px;"><span style="color:#9f8060;">왕비</span><br><span style="color:#2d3748;font-weight:500;">소헌왕후 심씨</span></div>
+        </div>
+        <div style="font-size:11px;color:#718096;margin-bottom:6px;">🏆 주요 업적</div>
+        <div style="display:flex;flex-wrap:wrap;gap:4px;">
+          <span style="background:#fef9ee;color:#9f6000;border:1px solid #f0d080;border-radius:10px;padding:2px 8px;font-size:10px;">훈민정음 창제</span>
+          <span style="background:#f0f7ff;color:#2563eb;border:1px solid #bfdbfe;border-radius:10px;padding:2px 8px;font-size:10px;">집현전</span>
+          <span style="background:#f0fdf4;color:#16a34a;border:1px solid #bbf7d0;border-radius:10px;padding:2px 8px;font-size:10px;">측우기</span>
+          <span style="background:#fff1f2;color:#be123c;border:1px solid #fecdd3;border-radius:10px;padding:2px 8px;font-size:10px;">4군 6진</span>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>상세형</h3>
+      <p>본명·왕비 등 신상정보 + 업적 태그로 시각화. 정보량이 풍부하고 보기 좋음.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="rich" onclick="toggleSelect(this)">
+    <div class="card-image" style="background:#f8f5f0;padding:16px;border-radius:8px;min-height:220px;">
+      <div style="background:#fff;border-radius:8px;padding:14px;border:1px solid #e2d9c9;box-shadow:0 2px 8px rgba(0,0,0,0.06);">
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px;">
+          <div style="width:38px;height:38px;background:#f0ebe3;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:16px;">👑</div>
+          <div>
+            <div style="font-size:14px;font-weight:bold;color:#2d3748;">세종대왕</div>
+            <div style="font-size:10px;color:#9f8060;">4대 · 1418~1450</div>
+          </div>
+        </div>
+        <div style="display:flex;gap:6px;margin-bottom:8px;font-size:10px;color:#718096;">
+          <div style="flex:1;background:#f8f5f0;border-radius:4px;padding:5px;text-align:center;">
+            <div style="font-size:14px;font-weight:bold;color:#c5a468;">32</div>
+            <div>재위 연수</div>
+          </div>
+          <div style="flex:1;background:#f8f5f0;border-radius:4px;padding:5px;text-align:center;">
+            <div style="font-size:14px;font-weight:bold;color:#c5a468;">8</div>
+            <div>주요 업적</div>
+          </div>
+          <div style="flex:1;background:#f8f5f0;border-radius:4px;padding:5px;text-align:center;">
+            <div style="font-size:14px;font-weight:bold;color:#c5a468;">조선</div>
+            <div>황금기</div>
+          </div>
+        </div>
+        <div style="font-size:10px;color:#718096;margin-bottom:5px;">업적 카테고리</div>
+        <div style="display:flex;flex-direction:column;gap:3px;">
+          <div style="display:flex;align-items:center;gap:6px;">
+            <span style="font-size:10px;color:#9f8060;width:40px;">문화</span>
+            <div style="flex:1;height:4px;background:#f0ebe3;border-radius:2px;overflow:hidden;"><div style="width:90%;height:100%;background:#c5a468;border-radius:2px;"></div></div>
+          </div>
+          <div style="display:flex;align-items:center;gap:6px;">
+            <span style="font-size:10px;color:#9f8060;width:40px;">과학</span>
+            <div style="flex:1;height:4px;background:#f0ebe3;border-radius:2px;overflow:hidden;"><div style="width:85%;height:100%;background:#c5a468;border-radius:2px;"></div></div>
+          </div>
+          <div style="display:flex;align-items:center;gap:6px;">
+            <span style="font-size:10px;color:#9f8060;width:40px;">외교</span>
+            <div style="flex:1;height:4px;background:#f0ebe3;border-radius:2px;overflow:hidden;"><div style="width:70%;height:100%;background:#c5a468;border-radius:2px;"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>리치 카드형</h3>
+      <p>재위 기간·업적 수 통계 + 업적 카테고리 시각화. 가장 풍부하고 인터랙티브.</p>
+    </div>
+  </div>
+</div>

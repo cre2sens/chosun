@@ -1,0 +1,113 @@
+<h2>왕 목록을 어떻게 배치할까요?</h2>
+<p class="subtitle">대시보드의 주요 레이아웃 방식을 선택해 주세요</p>
+
+<div class="cards">
+  <div class="card" data-choice="grid" onclick="toggleSelect(this)">
+    <div class="card-image" style="background:#f8f5f0;padding:16px;border-radius:8px;min-height:180px;">
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;">
+        <div style="background:#fff;border:1px solid #e2d9c9;border-radius:6px;padding:8px;text-align:center;box-shadow:0 1px 3px rgba(0,0,0,0.06);">
+          <div style="font-size:10px;color:#9f8060;">1대</div>
+          <div style="font-size:14px;font-weight:bold;color:#2d3748;">태조</div>
+          <div style="font-size:10px;color:#a0aec0;">1392</div>
+        </div>
+        <div style="background:#fff;border:1px solid #e2d9c9;border-radius:6px;padding:8px;text-align:center;box-shadow:0 1px 3px rgba(0,0,0,0.06);">
+          <div style="font-size:10px;color:#9f8060;">2대</div>
+          <div style="font-size:14px;font-weight:bold;color:#2d3748;">정종</div>
+          <div style="font-size:10px;color:#a0aec0;">1398</div>
+        </div>
+        <div style="background:#fff;border:1px solid #c5a468;border-radius:6px;padding:8px;text-align:center;box-shadow:0 1px 3px rgba(0,0,0,0.06);">
+          <div style="font-size:10px;color:#9f8060;">3대</div>
+          <div style="font-size:14px;font-weight:bold;color:#2d3748;">태종</div>
+          <div style="font-size:10px;color:#a0aec0;">1400</div>
+        </div>
+        <div style="background:#fff;border:1px solid #c5a468;border-radius:6px;padding:8px;text-align:center;box-shadow:0 2px 6px rgba(197,164,104,0.3);">
+          <div style="font-size:10px;color:#c5a468;">4대 ★</div>
+          <div style="font-size:14px;font-weight:bold;color:#2d3748;">세종</div>
+          <div style="font-size:10px;color:#a0aec0;">1418</div>
+        </div>
+        <div style="background:#fff;border:1px solid #e2d9c9;border-radius:6px;padding:8px;text-align:center;box-shadow:0 1px 3px rgba(0,0,0,0.06);">
+          <div style="font-size:10px;color:#9f8060;">5대</div>
+          <div style="font-size:14px;font-weight:bold;color:#2d3748;">문종</div>
+          <div style="font-size:10px;color:#a0aec0;">1450</div>
+        </div>
+        <div style="background:#fff;border:1px solid #e2d9c9;border-radius:6px;padding:8px;text-align:center;box-shadow:0 1px 3px rgba(0,0,0,0.06);">
+          <div style="font-size:10px;color:#9f8060;">6대</div>
+          <div style="font-size:14px;font-weight:bold;color:#2d3748;">단종</div>
+          <div style="font-size:10px;color:#a0aec0;">1452</div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>카드 그리드</h3>
+      <p>전체 27명의 왕을 격자형 카드로 한눈에 표시. 빠른 탐색에 최적화.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="timeline" onclick="toggleSelect(this)">
+    <div class="card-image" style="background:#f8f5f0;padding:16px;border-radius:8px;min-height:180px;position:relative;">
+      <div style="position:absolute;left:50%;top:16px;bottom:16px;width:2px;background:#e2d9c9;transform:translateX(-50%);"></div>
+      <div style="display:flex;flex-direction:column;gap:10px;position:relative;">
+        <div style="display:flex;align-items:center;gap:10px;">
+          <div style="flex:1;text-align:right;">
+            <div style="background:#fff;border:1px solid #e2d9c9;border-radius:6px;padding:6px 10px;display:inline-block;">
+              <div style="font-size:11px;font-weight:bold;color:#2d3748;">1대 태조</div>
+              <div style="font-size:10px;color:#a0aec0;">1392~1398</div>
+            </div>
+          </div>
+          <div style="width:12px;height:12px;background:#c5a468;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 2px #c5a468;flex-shrink:0;z-index:1;"></div>
+          <div style="flex:1;"></div>
+        </div>
+        <div style="display:flex;align-items:center;gap:10px;">
+          <div style="flex:1;"></div>
+          <div style="width:12px;height:12px;background:#c5a468;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 2px #c5a468;flex-shrink:0;z-index:1;"></div>
+          <div style="flex:1;">
+            <div style="background:#fff;border:1px solid #c5a468;border-radius:6px;padding:6px 10px;display:inline-block;box-shadow:0 2px 6px rgba(197,164,104,0.3);">
+              <div style="font-size:11px;font-weight:bold;color:#2d3748;">4대 세종 ★</div>
+              <div style="font-size:10px;color:#a0aec0;">1418~1450</div>
+            </div>
+          </div>
+        </div>
+        <div style="display:flex;align-items:center;gap:10px;">
+          <div style="flex:1;text-align:right;">
+            <div style="background:#fff;border:1px solid #e2d9c9;border-radius:6px;padding:6px 10px;display:inline-block;">
+              <div style="font-size:11px;font-weight:bold;color:#2d3748;">7대 세조</div>
+              <div style="font-size:10px;color:#a0aec0;">1455~1468</div>
+            </div>
+          </div>
+          <div style="width:12px;height:12px;background:#c5a468;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 2px #c5a468;flex-shrink:0;z-index:1;"></div>
+          <div style="flex:1;"></div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>세로 타임라인</h3>
+      <p>시간 순서가 직관적으로 보이는 수직 타임라인. 역사적 흐름 강조.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="table" onclick="toggleSelect(this)">
+    <div class="card-image" style="background:#f8f5f0;padding:16px;border-radius:8px;min-height:180px;">
+      <div style="background:#fff;border-radius:6px;overflow:hidden;border:1px solid #e2d9c9;">
+        <div style="display:grid;grid-template-columns:40px 1fr 80px 70px;background:#f0ebe3;padding:6px 10px;font-size:10px;color:#9f8060;font-weight:bold;border-bottom:1px solid #e2d9c9;">
+          <div>대수</div><div>왕명</div><div>재위기간</div><div>연수</div>
+        </div>
+        <div style="display:grid;grid-template-columns:40px 1fr 80px 70px;padding:6px 10px;font-size:11px;color:#2d3748;border-bottom:1px solid #f5f0ea;">
+          <div style="color:#9f8060;">1</div><div style="font-weight:500;">태조 이성계</div><div style="color:#718096;">1392~1398</div><div style="color:#718096;">6년</div>
+        </div>
+        <div style="display:grid;grid-template-columns:40px 1fr 80px 70px;padding:6px 10px;font-size:11px;background:#fffdf9;border-bottom:1px solid #f5f0ea;">
+          <div style="color:#c5a468;font-weight:bold;">4</div><div style="font-weight:700;color:#2d3748;">세종대왕 ★</div><div style="color:#718096;">1418~1450</div><div style="color:#718096;">32년</div>
+        </div>
+        <div style="display:grid;grid-template-columns:40px 1fr 80px 70px;padding:6px 10px;font-size:11px;color:#2d3748;border-bottom:1px solid #f5f0ea;">
+          <div style="color:#9f8060;">7</div><div style="font-weight:500;">세조</div><div style="color:#718096;">1455~1468</div><div style="color:#718096;">13년</div>
+        </div>
+        <div style="display:grid;grid-template-columns:40px 1fr 80px 70px;padding:6px 10px;font-size:11px;color:#2d3748;">
+          <div style="color:#9f8060;">22</div><div style="font-weight:500;">정조</div><div style="color:#718096;">1776~1800</div><div style="color:#718096;">24년</div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>인터랙티브 테이블</h3>
+      <p>정렬·필터 기능이 있는 표 형식. 정보를 체계적으로 비교하기 쉬운 구조.</p>
+    </div>
+  </div>
+</div>

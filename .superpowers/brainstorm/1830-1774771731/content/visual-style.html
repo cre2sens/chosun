@@ -1,0 +1,73 @@
+<h2>어떤 시각적 스타일을 원하시나요?</h2>
+<p class="subtitle">조선 왕 연대기 대시보드의 전반적인 분위기를 선택해 주세요</p>
+
+<div class="cards">
+  <div class="card" data-choice="traditional" onclick="toggleSelect(this)">
+    <div class="card-image" style="background:#1a0a00;padding:20px;border-radius:8px;min-height:180px;display:flex;flex-direction:column;gap:10px;">
+      <div style="background:#8B1A1A;color:#f5e6c8;padding:8px 16px;border-radius:4px;font-size:13px;font-weight:bold;text-align:center;border:1px solid #c0892a;">🏯 조선 왕조 연대기</div>
+      <div style="display:flex;gap:8px;">
+        <div style="flex:1;background:#2a1500;border:1px solid #c0892a;border-radius:4px;padding:10px;color:#f5e6c8;">
+          <div style="font-size:11px;color:#c0892a;margin-bottom:4px;">제 1대</div>
+          <div style="font-size:15px;font-weight:bold;color:#f5e6c8;">태조</div>
+          <div style="font-size:11px;color:#a0866a;">1392 ~ 1398</div>
+        </div>
+        <div style="flex:1;background:#2a1500;border:1px solid #c0892a;border-radius:4px;padding:10px;color:#f5e6c8;">
+          <div style="font-size:11px;color:#c0892a;margin-bottom:4px;">제 4대</div>
+          <div style="font-size:15px;font-weight:bold;color:#f5e6c8;">세종</div>
+          <div style="font-size:11px;color:#a0866a;">1418 ~ 1450</div>
+        </div>
+      </div>
+      <div style="background:#2a1500;border:1px solid #8B1A1A;border-radius:4px;padding:8px;color:#c0892a;font-size:11px;">한글 창제 · 과학기술 발전 · 집현전 설치</div>
+    </div>
+    <div class="card-body">
+      <h3>전통 한국풍</h3>
+      <p>진홍색과 금색 계열의 고전적 분위기. 조선 시대의 역사적 무게감을 강조합니다.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="modern" onclick="toggleSelect(this)">
+    <div class="card-image" style="background:#0f172a;padding:20px;border-radius:8px;min-height:180px;display:flex;flex-direction:column;gap:10px;">
+      <div style="background:linear-gradient(90deg,#3b82f6,#6366f1);color:#fff;padding:8px 16px;border-radius:4px;font-size:13px;font-weight:bold;text-align:center;">조선 왕조 연대기</div>
+      <div style="display:flex;gap:8px;">
+        <div style="flex:1;background:#1e293b;border:1px solid #334155;border-radius:6px;padding:10px;color:#e2e8f0;">
+          <div style="font-size:10px;color:#64748b;margin-bottom:4px;text-transform:uppercase;letter-spacing:1px;">01st King</div>
+          <div style="font-size:15px;font-weight:bold;color:#f8fafc;">태조</div>
+          <div style="font-size:11px;color:#94a3b8;">1392–1398</div>
+        </div>
+        <div style="flex:1;background:#1e293b;border:1px solid #3b82f6;border-radius:6px;padding:10px;color:#e2e8f0;">
+          <div style="font-size:10px;color:#3b82f6;margin-bottom:4px;text-transform:uppercase;letter-spacing:1px;">04th King</div>
+          <div style="font-size:15px;font-weight:bold;color:#f8fafc;">세종</div>
+          <div style="font-size:11px;color:#94a3b8;">1418–1450</div>
+        </div>
+      </div>
+      <div style="background:#1e293b;border-left:3px solid #3b82f6;border-radius:0 4px 4px 0;padding:8px;color:#94a3b8;font-size:11px;">훈민정음 창제 · 측우기 발명 · 4군 6진 개척</div>
+    </div>
+    <div class="card-body">
+      <h3>모던 다크</h3>
+      <p>다크 배경에 파란색 강조색. 깔끔하고 세련된 현대적 느낌의 데이터 대시보드.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="clean" onclick="toggleSelect(this)">
+    <div class="card-image" style="background:#f8f5f0;padding:20px;border-radius:8px;min-height:180px;display:flex;flex-direction:column;gap:10px;">
+      <div style="background:#2d3748;color:#fff;padding:8px 16px;border-radius:4px;font-size:13px;font-weight:bold;text-align:center;">조선 왕조 연대기</div>
+      <div style="display:flex;gap:8px;">
+        <div style="flex:1;background:#fff;border:1px solid #e2d9c9;border-radius:6px;padding:10px;box-shadow:0 1px 4px rgba(0,0,0,0.06);">
+          <div style="font-size:10px;color:#9f8060;margin-bottom:4px;">제 1대</div>
+          <div style="font-size:15px;font-weight:bold;color:#2d3748;">태조</div>
+          <div style="font-size:11px;color:#718096;">1392 ~ 1398</div>
+        </div>
+        <div style="flex:1;background:#fff;border:1px solid #c5a468;border-radius:6px;padding:10px;box-shadow:0 1px 4px rgba(0,0,0,0.06);">
+          <div style="font-size:10px;color:#c5a468;margin-bottom:4px;">제 4대</div>
+          <div style="font-size:15px;font-weight:bold;color:#2d3748;">세종</div>
+          <div style="font-size:11px;color:#718096;">1418 ~ 1450</div>
+        </div>
+      </div>
+      <div style="background:#fff;border-radius:4px;padding:8px;color:#718096;font-size:11px;border:1px solid #e2d9c9;">📜 한글 창제 · 과학기술 발전 · 집현전 설치</div>
+    </div>
+    <div class="card-body">
+      <h3>클린 & 따뜻한</h3>
+      <p>밝은 배경에 크림/베이지 톤. 교육적이고 따뜻한 느낌으로 누구나 보기 편한 스타일.</p>
+    </div>
+  </div>
+</div>
