@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>조선왕조 연대기</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-left">
+      <h1>🏯 조선왕조 연대기</h1>
+      <p class="header-subtitle">1392 ~ 1897 · 27대 왕 · 505년</p>
+    </div>
+    <div class="header-stats">
+      <div class="stat"><span class="stat-value">27</span><span class="stat-label">왕</span></div>
+      <div class="stat"><span class="stat-value">505</span><span class="stat-label">년</span></div>
+      <div class="stat"><span class="stat-value">1392</span><span class="stat-label">건국</span></div>
+    </div>
+  </header>
+
+  <div class="filter-bar">
+    <span class="filter-label">필터:</span>
+    <button class="filter-btn active" data-era="전체">전체</button>
+    <button class="filter-btn" data-era="초기">초기 (1~9대)</button>
+    <button class="filter-btn" data-era="중기">중기 (10~18대)</button>
+    <button class="filter-btn" data-era="후기">후기 (19~27대)</button>
+    <input type="text" id="search-input" class="search-input" placeholder="🔍 왕 이름 검색">
+  </div>
+
+  <main class="timeline-container">
+    <div class="timeline-line"></div>
+    <div id="timeline" class="timeline"></div>
+  </main>
+
+  <footer class="site-footer">
+    <p>조선왕조 연대기 · 데이터 출처: 국사편찬위원회</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
