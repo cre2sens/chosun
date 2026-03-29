@@ -162,5 +162,80 @@ function toggleKingCard(king) {
   });
 }
 
+// ===== Wikipedia API =====
+async function fetchWiki(wikiTitle) {
+  if (wikiCache[wikiTitle]) return wikiCache[wikiTitle];
+  const url = `https://ko.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(wikiTitle)}`;
+  try {
+    const res = await fetch(url);
+    if (!res.ok) throw new Error('not found');
+    const data = await res.json();
+    wikiCache[wikiTitle] = data;
+    return data;
+  } catch {
+    return null;
+  }
+}
+
+// ===== Wikipedia 패널 토글 =====
+async function toggleWikiPanel(wikiTitle, label, tagEl) {
+  // 이미 열려있는 패널 닫기
+  const existingPanel = tagEl.parentElement.querySelector('.wiki-panel');
+  if (existingPanel) {
+    const isOwn = tagEl.classList.contains('active') &&
+                  existingPanel.dataset.wiki === wikiTitle;
+    existingPanel.remove();
+    tagEl.parentElement.querySelectorAll('.achievement-tag').forEach(t => {
+      t.classList.remove('active');
+      const arrow = t.querySelector('.tag-arrow');
+      if (arrow) arrow.textContent = '▶';
+    });
+    if (isOwn) return;
+  }
+
+  // 태그 활성화
+  tagEl.classList.add('active');
+  const arrow = tagEl.querySelector('.tag-arrow');
+  if (arrow) arrow.textContent = '▼';
+
+  // 로딩 패널 삽입
+  const panel = document.createElement('div');
+  panel.className = 'wiki-panel';
+  panel.dataset.wiki = wikiTitle;
+  panel.innerHTML = `
+    <div class="wiki-panel-header">
+      <span class="wiki-panel-title">📖 ${label}</span>
+      <span class="wiki-badge">Wikipedia</span>
+    </div>
+    <p class="wiki-loading">정보를 불러오는 중...</p>
+  `;
+  tagEl.insertAdjacentElement('afterend', panel);
+
+  // API 호출
+  const data = await fetchWiki(wikiTitle);
+  if (!data) {
+    panel.innerHTML = `
+      <div class="wiki-panel-header">
+        <span class="wiki-panel-title">📖 ${label}</span>
+        <span class="wiki-badge">Wikipedia</span>
+      </div>
+      <p class="wiki-error">Wikipedia에서 정보를 찾을 수 없습니다.</p>
+    `;
+    return;
+  }
+
+  const extract = data.extract ? data.extract.slice(0, 300) : '';
+  const pageUrl = data.content_urls?.desktop?.page || `https://ko.wikipedia.org/wiki/${encodeURIComponent(wikiTitle)}`;
+
+  panel.innerHTML = `
+    <div class="wiki-panel-header">
+      <span class="wiki-panel-title">📖 ${data.title}</span>
+      <span class="wiki-badge">Wikipedia</span>
+    </div>
+    <p class="wiki-extract">${extract}${data.extract && data.extract.length > 300 ? '...' : ''}</p>
+    <a class="wiki-link" href="${pageUrl}" target="_blank" rel="noopener">→ Wikipedia에서 더 보기</a>
+  `;
+}
+
 // ===== 초기화 (Task 9에서 교체됨) =====
 document.addEventListener('DOMContentLoaded', loadKings);
