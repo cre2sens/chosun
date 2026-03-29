@@ -237,5 +237,35 @@ async function toggleWikiPanel(wikiTitle, label, tagEl) {
   `;
 }
 
-// ===== 초기화 (Task 9에서 교체됨) =====
-document.addEventListener('DOMContentLoaded', loadKings);
+// ===== 필터 + 검색 =====
+function filterKings() {
+  const filtered = allKings.filter(king => {
+    const eraMatch = activeEra === '전체' || king.era === activeEra;
+    const searchMatch = searchQuery === '' ||
+      king.name.includes(searchQuery) ||
+      (king.title || '').includes(searchQuery);
+    return eraMatch && searchMatch;
+  });
+  renderTimeline(filtered);
+}
+
+// ===== 초기화 =====
+document.addEventListener('DOMContentLoaded', async () => {
+  await loadKings();
+
+  // 시대 필터 버튼
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      activeEra = btn.dataset.era;
+      filterKings();
+    });
+  });
+
+  // 이름 검색
+  document.getElementById('search-input').addEventListener('input', (e) => {
+    searchQuery = e.target.value.trim();
+    filterKings();
+  });
+});
